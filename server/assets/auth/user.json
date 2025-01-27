@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "username": "john",
+    "password": "password",
+    "name": "John Doe",
+    "email": "john@example.com",
+    "isLoggedIn": false
+  },
+  {
+    "id": 2,
+    "username": "jane",
+    "password": "password",
+    "name": "Jane Smith",
+    "email": "jane@example.com",
+    "isLoggedIn": false
+  }
+]
