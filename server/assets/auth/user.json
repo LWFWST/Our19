@@ -5,7 +5,9 @@
     "password": "password",
     "name": "John Doe",
     "email": "john@example.com",
-    "isLoggedIn": false
+    "isLoggedIn": true,
+    "deviceId": "c7dfbefe22abeab5b465fb86a91b1ce1",
+    "avatar": "http://localhost:3000/images/1738474206236.png"
   },
   {
     "id": 2,
@@ -13,6 +15,8 @@
     "password": "password",
     "name": "Jane Smith",
     "email": "jane@example.com",
-    "isLoggedIn": false
+    "isLoggedIn": true,
+    "deviceId": "83eb820f754628f5d18b0d5577557e23",
+    "avatar": "http://192.168.139.207:3000/images/1738469681499.png"
   }
 ]

@@ -16,6 +16,10 @@ export interface User {
   id: string;         // 唯一ID
   username: string;   // 用户名
   password: string;   // 加密后的密码
+  name: string;       // 姓名
+  email: string;      // 邮箱
+  deviceId: string | null;
+  avatar: string | null; // 头像
   // 其他用户相关的属性
 }
 

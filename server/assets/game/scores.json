@@ -1,0 +1,515 @@
+[
+  {
+    "id": "1",
+    "username": "john",
+    "score": 1388,
+    "time": "2025-02-01T09:59:05.832Z",
+    "gameType": "2048"
+  },
+  {
+    "id": "2",
+    "username": "john",
+    "levelId": "1",
+    "moves": 4,
+    "time": 92,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "3",
+    "username": "john",
+    "levelId": "1",
+    "moves": 2,
+    "time": 4,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "4",
+    "username": "john",
+    "levelId": "1",
+    "moves": 2,
+    "time": 1,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "5",
+    "username": "john",
+    "levelId": "1",
+    "moves": 2,
+    "time": 1,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "6",
+    "username": "john",
+    "levelId": "1",
+    "moves": 5,
+    "time": 4,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "7",
+    "username": "john",
+    "levelId": "2",
+    "moves": 28,
+    "time": 15,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "8",
+    "username": "john",
+    "levelId": "3",
+    "moves": 47,
+    "time": 32,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "9",
+    "username": "jane",
+    "levelId": "1",
+    "moves": 1,
+    "time": 1,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "10",
+    "username": "jane",
+    "levelId": "1",
+    "moves": 1,
+    "time": 0,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "11",
+    "username": "jane",
+    "levelId": "1",
+    "moves": 1,
+    "time": 1,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "12",
+    "username": "jane",
+    "levelId": "1",
+    "moves": 1,
+    "time": 0,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "13",
+    "username": "jane",
+    "levelId": "1",
+    "moves": 1,
+    "time": 0,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "14",
+    "username": "jane",
+    "levelId": "1",
+    "moves": 1,
+    "time": 0,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "15",
+    "username": "jane",
+    "levelId": "1",
+    "moves": 1,
+    "time": 0,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "16",
+    "username": "jane",
+    "levelId": "1",
+    "moves": 1,
+    "time": 0,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "17",
+    "username": "jane",
+    "levelId": "1",
+    "moves": 1,
+    "time": 0,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "18",
+    "username": "jane",
+    "levelId": "1",
+    "moves": 1,
+    "time": 0,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "19",
+    "username": "jane",
+    "levelId": "1",
+    "moves": 1,
+    "time": 0,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "20",
+    "username": "jane",
+    "levelId": "1",
+    "moves": 1,
+    "time": 0,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "21",
+    "username": "jane",
+    "levelId": "1",
+    "moves": 1,
+    "time": 0,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "22",
+    "username": "jane",
+    "levelId": "1",
+    "moves": 7,
+    "time": 4,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "23",
+    "username": "jane",
+    "levelId": "3",
+    "moves": 47,
+    "time": 20,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "24",
+    "username": "john",
+    "score": 1452,
+    "time": "2025-02-01T15:04:44.817Z",
+    "gameType": "2048"
+  },
+  {
+    "id": "25",
+    "username": "john",
+    "levelId": "3",
+    "moves": 47,
+    "time": 22,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "26",
+    "username": "john",
+    "levelId": "3",
+    "moves": 49,
+    "time": 20,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "27",
+    "username": "john",
+    "levelId": "1",
+    "moves": 1,
+    "time": 0,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "28",
+    "username": "john",
+    "levelId": "1",
+    "moves": 1,
+    "time": 0,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "29",
+    "username": "john",
+    "levelId": "1",
+    "moves": 1,
+    "time": 0,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "30",
+    "username": "john",
+    "levelId": "2",
+    "moves": 26,
+    "time": 9,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "31",
+    "username": "john",
+    "levelId": "1",
+    "moves": 1,
+    "time": 0,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "32",
+    "username": "john",
+    "levelId": "1",
+    "moves": 1,
+    "time": 0,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "33",
+    "username": "john",
+    "levelId": "1",
+    "moves": 1,
+    "time": 0,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "34",
+    "username": "john",
+    "levelId": "1",
+    "moves": 1,
+    "time": 0,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "35",
+    "username": "john",
+    "levelId": "1",
+    "moves": 1,
+    "time": 0,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "36",
+    "username": "john",
+    "levelId": "1",
+    "moves": 1,
+    "time": 0,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "37",
+    "username": "john",
+    "levelId": "1",
+    "moves": 1,
+    "time": 0,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "38",
+    "username": "john",
+    "levelId": "1",
+    "moves": 1,
+    "time": 0,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "39",
+    "username": "john",
+    "score": 2904,
+    "time": "2025-02-01T15:08:42.873Z",
+    "gameType": "2048"
+  },
+  {
+    "id": "40",
+    "username": "john",
+    "score": 620,
+    "time": "2025-02-01T15:08:58.625Z",
+    "gameType": "2048"
+  },
+  {
+    "id": "41",
+    "username": "john",
+    "levelId": "1",
+    "moves": 1,
+    "time": 2,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "42",
+    "username": "john",
+    "levelId": "1",
+    "moves": 1,
+    "time": 0,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "43",
+    "username": "john",
+    "levelId": "3",
+    "moves": 47,
+    "time": 16,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "44",
+    "username": "john",
+    "levelId": "3",
+    "moves": 47,
+    "time": 15,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "45",
+    "username": "john",
+    "levelId": "2",
+    "moves": 26,
+    "time": 8,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "46",
+    "username": "john",
+    "levelId": "2",
+    "moves": 26,
+    "time": 7,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "47",
+    "username": "john",
+    "levelId": "1",
+    "moves": 1,
+    "time": 0,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "48",
+    "username": "john",
+    "levelId": "1",
+    "moves": 1,
+    "time": 0,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "49",
+    "username": "john",
+    "score": 2392,
+    "time": "2025-02-02T03:35:16.551Z",
+    "gameType": "2048"
+  },
+  {
+    "id": "50",
+    "username": "john",
+    "levelId": "1",
+    "moves": 1,
+    "time": 3,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "51",
+    "username": "john",
+    "levelId": "1",
+    "moves": 1,
+    "time": 0,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "52",
+    "username": "john",
+    "levelId": "1",
+    "moves": 5,
+    "time": 1,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "53",
+    "username": "john",
+    "levelId": "1",
+    "moves": 3,
+    "time": 0,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "54",
+    "username": "jane",
+    "levelId": "1",
+    "moves": 1,
+    "time": 2,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "55",
+    "username": "jane",
+    "levelId": "3",
+    "moves": 47,
+    "time": 13,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "56",
+    "username": "jane",
+    "levelId": "1",
+    "moves": 1,
+    "time": 0,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "57",
+    "username": "jane",
+    "levelId": "1",
+    "moves": 1,
+    "time": 0,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "58",
+    "username": "jane",
+    "score": 688,
+    "time": "2025-02-02T04:17:54.768Z",
+    "gameType": "2048"
+  },
+  {
+    "id": "59",
+    "username": "john",
+    "levelId": "1",
+    "moves": 1,
+    "time": 0,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "60",
+    "username": "john",
+    "levelId": "1",
+    "moves": 1,
+    "time": 0,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "61",
+    "username": "john",
+    "levelId": "2",
+    "moves": 26,
+    "time": 10,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "62",
+    "username": "john",
+    "score": 1388,
+    "time": "2025-02-02T05:22:50.815Z",
+    "gameType": "2048"
+  },
+  {
+    "id": "63",
+    "username": "john",
+    "levelId": "1",
+    "moves": 1,
+    "time": 1,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "64",
+    "username": "john",
+    "levelId": "1",
+    "moves": 1,
+    "time": 0,
+    "gameType": "sokoban"
+  },
+  {
+    "id": "65",
+    "username": "john",
+    "levelId": "1",
+    "moves": 1,
+    "time": 0,
+    "gameType": "sokoban"
+  }
+]

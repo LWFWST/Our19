@@ -1,0 +1,98 @@
+[
+    {
+        "id": "1",
+        "title": "React Native 开发实践",
+        "summary": "深入探讨React Native开发中的关键技术和最佳实践，帮助开发者构建高质量的跨平台应用。",
+        "coverImage": "https://picsum.photos/800/400",
+        "content": [
+            {
+                "type": "paragraph",
+                "text": "React Native 是一个优秀的跨平台移动应用开发框架。它允许开发者使用 JavaScript 和 React 来构建原生移动应用。本文将分享一些 React Native 开发中的最佳实践和常见问题解决方案。"
+            },
+            {
+                "type": "image",
+                "url": "https://picsum.photos/600/300",
+                "caption": "React Native 架构示意图"
+            },
+            {
+                "type": "paragraph",
+                "text": "在开发 React Native 应用时，性能优化是一个重要的话题。使用 FlatList 替代 ScrollView 来展示长列表，实现虚拟化渲染可以显著提升应用性能。"
+            },
+            {
+                "type": "code",
+                "language": "javascript",
+                "content": "const MyList = () => {\n  return (\n    <FlatList\n      data={items}\n      renderItem={renderItem}\n      keyExtractor={item => item.id}\n    />\n  );\n};"
+            }
+        ],
+        "author": "张三",
+        "authorAvatar": "https://picsum.photos/100",
+        "time": "2024-03-20",
+        "readingTime": "5 分钟",
+        "tags": ["React Native", "移动开发", "JavaScript"],
+        "icon": "https://picsum.photos/200"
+    },
+    {
+        "id": "2",
+        "title": "Expo 路由系统详解",
+        "summary": "详细介绍 Expo Router 的工作原理和使用方法，助你构建清晰的应用导航结构。",
+        "coverImage": "https://picsum.photos/800/401",
+        "content": [
+            {
+                "type": "paragraph",
+                "text": "Expo Router 是一个基于文件系统的路由解决方案，专为 Expo 应用设计。它提供了直观的路由配置方式和强大的导航功能。"
+            },
+            {
+                "type": "image",
+                "url": "https://picsum.photos/600/301",
+                "caption": "Expo Router 文件系统结构"
+            },
+            {
+                "type": "paragraph",
+                "text": "文件系统路由的优势在于其直观性和可维护性。通过目录结构即可定义路由层级，无需额外的路由配置文件。"
+            },
+            {
+                "type": "code",
+                "language": "typescript",
+                "content": "// app/index.tsx\nexport default function Home() {\n  return <View><Text>首页</Text></View>;\n}"
+            }
+        ],
+        "author": "李四",
+        "authorAvatar": "https://picsum.photos/101",
+        "time": "2024-03-21",
+        "readingTime": "8 分钟",
+        "tags": ["Expo", "React Native", "路由"],
+        "icon": "https://picsum.photos/201"
+    },
+    {
+        "id": "3",
+        "title": "移动应用性能优化指南",
+        "summary": "全面的移动应用性能优化指南，涵盖从代码层面到资源管理的各个优化要点。",
+        "coverImage": "https://picsum.photos/800/402",
+        "content": [
+            {
+                "type": "paragraph",
+                "text": "性能优化是移动应用开发中的重要环节。本文将介绍一系列实用的性能优化技巧，包括图片懒加载、列表性能优化、内存管理等方面的最佳实践。"
+            },
+            {
+                "type": "image",
+                "url": "https://picsum.photos/600/302",
+                "caption": "性能优化关键指标"
+            },
+            {
+                "type": "paragraph",
+                "text": "图片优化是提升应用性能的关键因素之一。使用适当的图片格式和大小，实现图片的懒加载和缓存，可以显著改善应用的加载速度和内存占用。"
+            },
+            {
+                "type": "code",
+                "language": "javascript",
+                "content": "const optimizedImage = {\n  uri: imageUrl,\n  width: 300,\n  height: 200,\n  cache: 'force-cache'\n};"
+            }
+        ],
+        "author": "王五",
+        "authorAvatar": "https://picsum.photos/102",
+        "time": "2024-03-22",
+        "readingTime": "6 分钟",
+        "tags": ["性能优化", "移动开发", "最佳实践"],
+        "icon": "https://picsum.photos/202"
+    }
+] 

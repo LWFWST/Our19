@@ -38,6 +38,7 @@ export default function MainLayout() {
                     tabBarIcon: ({ color, size }) => (
                         <Ionicons name="chatbubbles" size={size} color={color} />
                     ),
+                    headerShown: false,
                 }}
             />
             {/* 个人资料标签 */}
